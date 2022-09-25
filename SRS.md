@@ -1,6 +1,7 @@
 # 1. Introduction
 ## 1.1	Purpose 
 The purpose of this document is to describe the Hall Management System.
+
 1.2	Document Conventions
 Scope of Hall Management System is basically creating the manual hall system into an internet-based application.                                                                                                                          
 The project is specifically designed for the use of students residing in the hall and the hall administrators.
