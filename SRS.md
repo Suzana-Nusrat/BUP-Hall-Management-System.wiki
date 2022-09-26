@@ -175,13 +175,19 @@ These are sub-modules in this phase.
 
 The Administrator can:
 •	Allot different students to the hostel rooms.
+
 •	Vacate the students for the hostels.
+
 •	Control the status of the fee payment.
-•	Edit the details of the students &amp; modify the student records.
+
+•	Edit the details of the students and modify the student records.
 
 **Students Module:**
+
 •	It allows different users to access the registration forms.
+
 •	He can view the student administration division of the hostel and also view the notice boards.
+
 
 ## 4.2	Meal management
 
