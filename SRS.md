@@ -19,6 +19,7 @@ This Software Requirements document is intended for:
 
 
 ## 1.4	Product Scope
+
 The purpose of the hall management system is to ease the management of meals, cost & billing, and allotment to create a convenient and easy-to-use application for both the students and the administrators. The system is based on a relational database with meal entries of the allotted students and total bill viewing. The administrators, get to view everyday shopping costs and student bills. We will have a database server supporting all the hall buildings. Above all, we hope to provide a comfortable user experience along with the best pricing available.
 ## 1.5	References
 [1]	“SRS Hostel Management System HMS - PDF Free Download.” https://qdoc.tips/srs-hostel-management-system-hms-pdf-free.html (accessed Aug. 17, 2022).
