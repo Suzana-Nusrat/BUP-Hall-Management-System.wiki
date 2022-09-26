@@ -29,24 +29,3 @@ End Time: 11:30 PM
 •	6 Document project details in GitHub wiki pages.
 
 
-Action	        Allocated team member(s)	Deadline
-***
-
-Action-1	NZ, SH, AA, SS	                14/09/2022
-***
-
-Action-2	NS	                        14/09/2022
-***
-
-Action-3	NZ, SH, AA, SS	                14/09/2022
-***
-
-Action-4	NS, AA	                        17/09/2022
-***
-
-Action-5	OH, SS	                        15/09/2022
-***
-
-Action-6	NS	                        26/09/2022
-
-
