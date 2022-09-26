@@ -16,6 +16,10 @@ End Time: 11:15 PM
 
 ****Actions****
 
+
+
 =======
+![scrum](https://user-images.githubusercontent.com/87322804/192201396-443935d1-835b-485f-bc63-138e773c725e.png)
+
 
 * All complete
