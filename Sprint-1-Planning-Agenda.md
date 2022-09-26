@@ -4,7 +4,7 @@
 
 =============================
 
-•	The next 6-8 weeks, we are going to work on a project.
+•	The next 2-4 weeks, we are going to work on a project.
 
 •	Everyone should be able to use git, github wiki’s, Trello, Slack.
 
