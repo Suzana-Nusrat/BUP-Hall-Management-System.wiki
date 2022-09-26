@@ -278,6 +278,7 @@ Security systems need database storage just like many other applications. Howeve
 ## 5.4	Software Quality Attributes
 
 ****Availability:**** The system should be available at the specified sessions as many students are making entries at a time.
+
 ****Correctness:**** The administrators will have the authority to insert, update or delete any student information. Students must enter for the next day’s meal before the session expiration. After the session expired, if any student wants to have a meal, talk to an administrative body, they can do the entry and have a meal.
 
 ****Maintainability:**** The administrators and students should maintain correct schedules for meals and cost & billing. Allotment will be done upon vacancies.
