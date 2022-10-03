@@ -10,22 +10,25 @@
 
 ****=========****
 
-• Finding Initial objectives
+* Finding Initial objectives
 * Discuss Sprint-2 backlog
 * Language selection
+* Features review
 
 ****Actions****
 
 ****=======****
 
-• Create Trello board ….
+* Create Trello board
 
-• Learn connecting database using PHP
+* Learn connecting database using PHP
 
-• 
+* Coding Standards identification
 
-• Coding Standards identification.
+* Finding proper documentation tools
 
-• 5 Finding proper documentation tools.
+* Document project details in GitHub wiki pages
 
-• 6 Document project details in GitHub wiki pages.
+* Create database
+
+* Assign features on Trello board
