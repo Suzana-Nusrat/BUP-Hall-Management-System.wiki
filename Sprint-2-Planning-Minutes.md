@@ -1,6 +1,6 @@
 ****Date/Location:**** 29-Sep-2022, ZOOM 
 
-****Attendees:**** Nusrat Suzana (NS), Obony Hamid (OH), Asana Alo (AA), Shahinul Islam Santo (SS)
+****Attendees:**** Nusrat Suzana (NS), Obony Hamid (OH), Afsana Alo (AA), Shahinul Islam Santo (SS)
 
 ****Start Time:**** 10:00 PM
 
