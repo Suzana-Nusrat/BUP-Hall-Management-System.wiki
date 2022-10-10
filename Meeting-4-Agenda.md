@@ -10,8 +10,11 @@ Sprint 2 evolution 26-Oct-2022
 
 Today we will discuss our work progress and resolve the problems we have faced while working on our project.
 
+
+
 General Items  
-===============                                                                                                                                      
+=============== 
+                                                                                                                                     
 
 *   Install Xampp (https://www.apachefriends.org/download_success.html)
 *   Install Git bash (https://git-scm.com/downloads)
