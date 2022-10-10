@@ -11,9 +11,9 @@ Today we will discuss our work progress and resolve the problems we have faced w
 **General Items**
 **==============**
 
-     • Install Xampp (https://www.apachefriends.org/download_success.html)
-     • Install Git bash (https://git-scm.com/downloads)
-     • Demo Use of PhpMyAdmin
-     • How to use MVC in our Project
-     • Solve port related problem of xampp
+*      Install Xampp (https://www.apachefriends.org/download_success.html)
+*      Install Git bash (https://git-scm.com/downloads)
+*      Demo Use of PhpMyAdmin
+*      How to use MVC in our Project
+*      Solve port related problem of xampp
 
