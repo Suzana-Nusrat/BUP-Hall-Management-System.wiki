@@ -168,20 +168,33 @@ This section provides a form to the students which can be filled by them, and a 
 
 This section gives a functional requirement of this feature that applies to the HMS.
 These are sub-modules in this phase.
+
 •	Administrator module.
+
 •	Students Module
+
 
 **Administrator module:**
 
+
+
 The Administrator can:
+
 •	Add menu items everyday
+
 
 •	Check entried meals.
 
+
 •	Control the status of the fee payment.
 
+
 •	Add notice.
+
+
 •	Check remarks.
+
+
 
 **Students Module:**
 
@@ -229,6 +242,7 @@ Sub modules in this phase are-
 
 •	View remarks
 
+
 ****Students Module:****
 
 •	Students will fill in a form to request a meal
@@ -236,6 +250,7 @@ Sub modules in this phase are-
 •	It allows the user to cancel a meal a day ago
 
 •	Students can view the number of meals taken and the cost associated with it per month
+
 
 ## 4.3	Online Payment
 
